@@ -1,0 +1,74 @@
+﻿County,Serial,Issues for research,Grouping,Feasibility Karis,Importance - Karis,Feasibility Vyollah,Importance Vyollah,Feasibility Otambo,Importance Otambo,Feasibility SCHILLER,Importance SCHILLER,Feasibility MATHU,Importance MATHU
+Kajiado,1, .Limited supply of  essential and crucial drugs,Essential medicine supply chain,5,5,5,5,5,5,2,5,1,5
+Kajiado,2, . Shortage and lack of critical  qualified health professionals,HRH,4,5,3,5,1,5,3,5,1,5
+Kajiado,3, . Poor and lack of critical infrastructure,Infrastructure,4,5,1,5,1,5,2,5,1,5
+Kajiado,4, . More facilities in rural areas,Infrastructure,4,4,1,4,1,4,2,4,1,4
+Kajiado,5, . Communicable diseases (HIV and AIDS / TB),Disease burden,4,3,3,3,5,3,3,3,3,3
+Kajiado,6, . Malnutrition ,Disease burden,5,3,3,3,5,3,3,3,2,3
+Kajiado,7, . Perinatal deaths,Disease burden,3,3,3,3,5,3,2,3,4,3
+Kajiado,8," . Equality of uhc staff to pnp staff
+",HRH,4,3,3,3,1,3,3,3,2,3
+Kitui,9, . Drugs supply has  been inadequate.,Essential medicine supply chain,5,5,5,5,5,5,2,5,2,5
+Kitui,10, . Some of useful equipment still lacking in most of our hospitals,HTA,5,4,1,4,1,4,3,4,2,4
+Meru,11, . the advocacy was not well done UHC was launched at the national level and not effectively done,community awareness,5,5,5,5,5,5,5,5,5,5
+Meru,12, . Lack of manpower,HRH,5,5,3,5,1,5,3,5,1,5
+Meru,13, . Lack of financial resources,Healthcare Financing,3,5,2,5,1,5,3,5,1,5
+Meru,14, . Provision of adequate health commodities ,commodities (excludes drugs),3,4,5,4,5,4,2,4,1,4
+Meru,15, . Delayed salaries for healthcare workers leading to low morale,HRH,3,4,2,4,1,4,3,4,2,4
+Meru,16, . Inadequate finances for health,Healthcare Financing,3,4,2,4,1,4,3,4,2,4
+Nyandarua,17," . Human resource for health-acute staff shortage
+",HRH,4,3,3,3,1,3,4,3,1,3
+Nyandarua,18," . Health financing-Resources not enough
+
+",Healthcare Financing,3,4,2,4,1,4,3,4,1,4
+Nyandarua,19, . Use of available data in decision making-,Data for decision making,5,4,3,4,5,4,5,4,5,4
+Nyandarua,20, . Meeting the expectation of the community in regard to drugs on non communicable  conditions in PHC,Communities engagement,5,4,5,4,5,4,3,4,2,4
+Nyandarua ,21," . Little insufficient support in level  ,  and   levels. ",HRH,,3,3,3,5,3,3,3,3,3
+Nyandarua ,22, . Human resources is severely short-staffed with difficulties in service delivery implementation ,HRH,4,3,3,3,1,3,3,3,2,3
+Nyandarua ,23," . Inadequate staff , despite having adequate facilities ,the county does not have enough man power and that would affect documentation",HRH,4,5,3,5,1,5,3,5,2,5
+Nyandarua ,24, . We have non communicable diseases  for example diabetes and more sensitization need to be done to the community on better lifestyle.,Disease burden,5,5,3,5,5,5,5,5,4,5
+Nyandarua ,25, . There are some diseases that have emerged like leishmaniasis that  were not previously   present in the county which need to addressed ,Disease burden,3,5,3,5,5,5,5,5,4,5
+Nyandarua ,26," . Persistent Shortages of Essential Medicines and Supplies
+Despite efforts to ensure a steady supply, stockouts of essential medicines and medical supplies continue to disrupt service delivery. Research could investigate the supply chain efficiency, factors causing frequent stockouts, and gaps in procurement and distribution processes. A study could assess whether challenges are due to budgetary constraints, logistical inefficiencies, or demand forecasting issues.",Essential medicine supply chain,3,5,5,5,2,5,3,5,1,5
+Nyandarua ,27," . Limited Access to Specialized Healthcare
+Many residents still struggle to access specialized services, such as radiology, dialysis, and advanced surgical care, often available only in larger hospitals. Research could explore the feasibility of decentralizing specialized services, the demand for such services, and the cost-effectiveness of establishing partnerships or satellite units for specialized care in rural areas.",Primary Health Service access,4,5,1,5,5,5,5,5,1,5
+Nyandarua ,28," . Financial Barriers and Low Health Insurance Enrollment
+Financial constraints continue to limit access, particularly for uninsured residents. Research could examine the barriers to health insurance enrollment in Nyandarua County, including socioeconomic factors, awareness levels, and perceptions of the value of health insurance. This research could inform targeted strategies to increase insurance uptake, making healthcare more affordable.",health insurance,4,5,2,5,1,5,3,5,1,5
+Nyandarua ,29," . Insufficient Primary Healthcare Coverage and Preventive Services
+Despite community health programs, gaps remain in primary healthcare and preventive services, particularly in rural and underserved areas. Research could analyze community health volunteer (CHV) deployment, training, and support, as well as assess the impact of preventive health services on disease burden. This would provide insight into scaling up these services effectively.",Primary Health Service access,3,5,3,5,2,5,5,5,2,5
+Nyandarua ,30," . High Out-of-Pocket Expenditures and Limited Financial Protections
+Residents still face significant out-of-pocket expenses, particularly for chronic illness treatments. Research could explore the extent of these expenses, the financial burden on households, and the effectiveness of current financial protection measures, including the Social Health Insurance Fund. Findings could guide policy improvements for better financial protection.",health insurance,4,5,2,5,1,5,3,5,2,5
+Nyandarua ,31," . Inadequate Infrastructure in Remote and Rural Areas
+Infrastructure gaps in remote areas, including lack of electricity, water, and basic equipment, hamper effective healthcare delivery. Research could assess the specific infrastructure challenges at health facilities across the county, quantify the impact on service delivery, and explore feasible infrastructure improvement models. This could include evaluating the potential of solar energy solutions, water access initiatives, and mobile clinics.",Infrastructure,3,5,1,5,1,5,4,5,1,5
+Nyandarua ,32," . Healthcare Workforce Shortages and High Turnover
+Many health facilities face understaffing, especially in specialized roles, leading to high workloads and reduced service quality. Research could analyze healthcare worker satisfaction, factors influencing turnover, and the availability of skilled professionals in Nyandarua. Evidence-based recommendations could then be developed for recruitment, retention strategies, and training needs.",HRH,3,5,3,5,1,5,4,5,1,5
+Nyandarua ,33," . Gaps in Health Information Systems
+The lack of integrated, real-time health information systems limits effective data-driven decision-making and planning. Research could investigate the current information systems, their coverage, and utilization, and identify obstacles to implementing a more robust digital health infrastructure. This study could also examine the role of telemedicine and digital platforms in enhancing access to healthcare.",Data for decision making,4,5,3,5,4,5,5,5,4,5
+Nyandarua ,34,"9. Low Utilization of Maternal and Child Health Services
+Some maternal and child health indicators are still below target, with low utilization of antenatal and postnatal services in some areas. Research could examine barriers that women face in accessing these services, including cultural, financial, and logistical obstacles. Additionally, research could explore community-based solutions to increase service utilization and improve maternal and child health outcomes.",Disease burden,3,5,3,5,5,5,3,5,4,5
+Nyandarua ,35," 0. Limited Mental Health and Psychosocial Support Services
+Mental health services remain limited, with few resources or trained personnel for mental healthcare. Research could assess the mental health burden in Nyandarua County, community attitudes toward mental health, and the existing capacity for service provision. Findings could support the integration of mental health services into primary care and inform community-based mental health initiatives.",Disease burden,3,5,3,5,5,5,4,5,4,5
+Nyandarua ,36,"  . Weak Governance and Accountability Mechanisms
+Inconsistent governance and accountability have affected resource management and service quality. Research could investigate the effectiveness of existing governance structures and identify challenges in accountability within the health system. This study could assess the impact of governance issues on UHC implementation and suggest policy reforms for stronger, more transparent health governance.",Governance,3,5,1,5,5,5,2,5,4,5
+Nyandarua ,37,"  . Inadequate Public-Private Partnerships (PPPs) in Healthcare Delivery
+While there have been some partnerships, opportunities for effective public-private partnerships remain underutilized. Research could explore barriers to developing and sustaining PPPs, the potential benefits of expanding them, and best practices for PPPs that align with the countyâ€™s health priorities.",Partnerships,3,5,2,5,1,5,2,5,2,5
+Nyandarua ,38, . Issues social insurance among community members,Health insurance,3,3,2,3,1,3,3,3,1,3
+Nyandarua ,39, . Know the exact county  burden in terms of chronic illness and others diseases .,Disease burden,3,3,3,3,5,3,3,3,5,3
+Nyandarua ,40, . Community perception on public health facilities.,community awareness,3,3,5,3,5,3,5,3,5,3
+Taita Taveta ,41," . Inadequate Resources in the implementation of UHC, no designated UHC coordinator ",resources,3,5,2,5,5,5,3,5,1,5
+Taita Taveta ,42," . Funding, training, monitoring and evaluation ",Monitor_Evaluation (M&E),3,5,2,5,1,5,3,5,1,5
+Taita Taveta ,43, . Support for level   lack of stipends to CHP,HRH,3,5,3,5,5,5,3,5,2,5
+Taita Taveta ,44, . LACK of support for PHN ,Primary Health Service access,3,5,3,5,0,5,3,5,2,5
+Taita Taveta ,45, . Knowledge gaps among CHP,HRH,3,5,3,5,3,5,4,5,3,5
+Taita Taveta ,46, . Inadequately equiped level   and  ,Infrastructure,4,5,1,5,0,5,3,5,1,5
+Taita Taveta ,47, . High turnover of Health care worker's.  The County has faced and still facing high turnover of staff who are moving for greener pastures within the country and outside. This had led to acute staff shortage,HRH,3,4,3,4,5,4,2,4,1,4
+Taita Taveta ,48," . Lack of adequate health care commodities including pharmaceutical, non pharmaceutical,  laboratory commodities and basic equipment and oxygen. ",health commondities,4,4,5,4,2,4,3,4,1,4
+Taita Taveta ,49," . Poor referral system, this has been contributed by the county not having enough ambulance services and emergency medical technicians.",Referral system,3,4,2,4,4,4,2,4,2,4
+Taita Taveta ,50," . Lack of health products and technologies in health facilities
+",HTA,3,3,5,3,2,3,3,3,2,3
+Taita Taveta ,51," . Non motivated staff
+",HRH,3,3,3,3,2,3,2,3,2,3
+Taita Taveta ,52," . Lack of adequate resources
+",Healthcare Financing,3,3,2,3,1,3,2,3,1,3
+Taita Taveta ,53," . Low community awareness
+",community awareness,5,3,5,3,5,3,5,3,5,3
